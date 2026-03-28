@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.funcignore
+.vscode/
+deploy.zip
+*.log
+local.settings.json
+out.txt
